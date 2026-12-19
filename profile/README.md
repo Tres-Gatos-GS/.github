@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-escuro.png">
-    <img src="assets/logo-claro.png" alt="Tres Gatos Game Studio" width="480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tres-Gatos-GS/.github/main/profile/assets/logo-escuro.png">
+    <img src="https://raw.githubusercontent.com/Tres-Gatos-GS/.github/main/profile/assets/logo-claro.png" alt="Tres Gatos Game Studio" width="480">
   </picture>
 </p>
 
@@ -19,6 +19,6 @@
 
 ## Em desenvolvimento
 
-**Enrolada**: um jogo de cobrinha para celular, em que você vence dando um abraço. Em breve para iPhone e Android.
+**Enrolada**: um jogo de cobrinha para celular. Em breve para iPhone e Android.
 
 Acompanhe as novidades nas nossas redes.
