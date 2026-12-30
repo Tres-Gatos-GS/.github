@@ -14,6 +14,7 @@
   <a href="https://www.instagram.com/tresgatosgs">Instagram</a> ·
   <a href="https://x.com/TresGatosGS">X</a> ·
   <a href="https://www.tiktok.com/@tresgatosgs">TikTok</a> ·
+  <a href="https://www.youtube.com/@TresGatosGS">YouTube</a> ·
   <a href="mailto:tresgatosgamestudio@gmail.com">Contato</a>
 </p>
 
